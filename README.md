@@ -18,4 +18,4 @@ Python, PyTorch, Flower, Docker
 
 ## Portfolio
 
-https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/
+https://dr-jeremiahkiiru.github.io/
